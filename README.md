@@ -110,6 +110,8 @@ safely, reliably, and sustainably.
 
 **LinkedIn:** https://www.linkedin.com/in/krisboehm/
 
+**LinkedIn:** https://www.linkedin.com/company/cyberbykris/
+
 ---
 
 *Independent projects and publications represent my own
