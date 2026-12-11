@@ -9,8 +9,9 @@ cybersecurity, artificial intelligence, and practical software
 engineering.
 
 My work focuses on secure AI architectures, intelligent agent
-orchestration, governance, and developing practical solutions
-to real-world technical challenges.
+orchestration, Zero Trust, governed automation, and developing
+practical solutions that can be independently verified in
+production.
 
 Through **CyberByKris**, I independently develop, research,
 and document projects emphasizing security, reliability,
@@ -43,6 +44,50 @@ operationally trustworthy.
 ---
 
 ## Featured Projects
+
+### [RADAR — Governed and Accountable Agentic AI Systems](https://github.com/CyberByKris/radar-framework)
+
+A vendor-neutral reference architecture for governed and
+accountable agentic AI systems, supported by cross-domain
+implementation evidence and two DOI-backed independent
+research publications.
+
+**Key accomplishments:**
+
+- Published reference architecture and operational validation supplement.
+- Two documented implementation domains: cybersecurity intelligence and governed production operations.
+- 158 passing regression tests across both implementations.
+- 17 verified public production resources.
+- Seven implementation-derived governance findings.
+- Explicit authorization, independent enforcement, evidence integrity, and execution verification.
+
+**Resources:**
+
+- [GitHub Repository](https://github.com/CyberByKris/radar-framework)
+- [Research Center](https://cyberbykris.com/radar/)
+- [Original White Paper](https://doi.org/10.5281/zenodo.24569653)
+- [Supplement I](https://doi.org/10.5281/zenodo.25072520)
+
+*Never Trust. Continuously Verify. Explicitly Authorize.*
+
+### [KrispyMemphis Catalog Manager — Governed YouTube Optimization](https://github.com/CyberByKris/krispymemphis-catalog-manager)
+
+A YouTube catalog intelligence and optimization platform
+combining analytics, metadata recommendations, human
+authorization, controlled production execution, and
+RADAR-based governance.
+
+**Key accomplishments:**
+
+- YouTube Data and Analytics API integration.
+- Native macOS application launcher.
+- Human-in-the-loop production authorization.
+- 135 passing regression tests.
+- 17 verified public video tag updates.
+- External-state verification and reconciliation.
+
+This repository is a public application showcase. The working
+application source code is maintained privately.
 
 ### [Rook SLM Framework](https://github.com/CyberByKris/rook-slm-framework)
 
