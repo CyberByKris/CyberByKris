@@ -65,13 +65,17 @@ RADAR is my vendor-neutral reference architecture for governed and accountable a
 - [RADAR v1.0 on Zenodo](https://doi.org/10.5281/zenodo.24569653)
 - [RADAR in Action implementation research](https://github.com/CyberByKris/radar-framework/tree/main/research/implementations)
 
+---
+
 ### I, CEO: When AI Takes Charge
 
-[![Book cover for I, CEO: When AI Takes Charge by Kris Boehm](docs/images/i-ceo-cover.png)](https://www.amazon.com/dp/B0DTT7GR3V)
+<a href="https://www.amazon.com/dp/B0DTT7GR3V"><img src="docs/images/i-ceo-cover.png" alt="Book cover for I, CEO: When AI Takes Charge by Kris Boehm" width="150"></a>
 
 I am the author of *I, CEO: “When AI Takes Charge: Redefining Leadership, Trust, and Innovation”*, a speculative leadership narrative exploring delegated authority, executive decision-making, accountability, trust, and human judgment in an AI-enabled enterprise.
 
 [View the official book listing on Amazon](https://www.amazon.com/dp/B0DTT7GR3V)
+
+---
 
 ### Ongoing publications
 
