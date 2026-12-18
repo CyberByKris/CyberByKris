@@ -54,10 +54,29 @@ A governed media-processing workflow that binds execution to explicit authorizat
 - Failure-safe filesystem and media-processing workflows
 - Reproducible tests, manifests, and restoration-oriented validation
 
-## Research and technical publications
+## Research, Publications & Thought Leadership
 
-- [CyberByKris Research Center](https://cyberbykris.com/radar/)
-- [RADAR Framework](https://github.com/CyberByKris/radar-framework)
+### RADAR Framework
+
+RADAR is my vendor-neutral reference architecture for governed and accountable agentic AI systems. The repository, research center, and DOI record provide the public architecture, implementation research, and authoritative publication metadata.
+
+- [RADAR GitHub repository](https://github.com/CyberByKris/radar-framework)
+- [RADAR Research Center](https://cyberbykris.com/radar/)
+- [RADAR v1.0 on Zenodo](https://doi.org/10.5281/zenodo.24569653)
+- [RADAR in Action implementation research](https://github.com/CyberByKris/radar-framework/tree/main/research/implementations)
+
+### I, CEO: When AI Takes Charge
+
+[![Book cover for I, CEO: When AI Takes Charge by Kris Boehm](docs/images/i-ceo-cover.png)](https://www.amazon.com/dp/B0DTT7GR3V)
+
+I am the author of *I, CEO: “When AI Takes Charge: Redefining Leadership, Trust, and Innovation”*, a speculative leadership narrative exploring delegated authority, executive decision-making, accountability, trust, and human judgment in an AI-enabled enterprise.
+
+[View the official book listing on Amazon](https://www.amazon.com/dp/B0DTT7GR3V)
+
+### Ongoing publications
+
+- [Cyber&AI Chronicles](https://www.linkedin.com/newsletters/cyber-ai-chronicles-7294817831362183168/) — articles on cybersecurity, AI governance, enterprise architecture, and digital trust.
+- **Field Notes** — practical observations from independent cybersecurity, AI, and systems-engineering work. A sufficiently specific public index is not yet verified, so no external link is presented here.
 
 Independent projects and publications represent my own technical work and perspectives, not those of my employer.
 
