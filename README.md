@@ -1,163 +1,67 @@
-# Kris Boehm, CISSP
+# Kris Boehm, CISSP | Cybersecurity & AI Architecture | Creator of RADAR
 
-### Cybersecurity Strategist | AI Architect | Technical Practitioner
+Cybersecurity and AI architecture professional designing and implementing governed, secure, and accountable systems.
 
-Welcome to my GitHub profile.
+Through **CyberByKris**, I develop independent reference architectures, enforcement prototypes, local-first applications, and operational tooling focused on explicit authorization, bounded execution, evidence integrity, and human control.
 
-I'm a cybersecurity professional exploring the intersection of
-cybersecurity, artificial intelligence, and practical software
-engineering.
+## Professional focus
 
-My work focuses on secure AI architectures, intelligent agent
-orchestration, Zero Trust, governed automation, and developing
-practical solutions that can be independently verified in
-production.
+- Cybersecurity and Zero Trust architecture
+- Secure agentic AI and AI governance
+- Authorization, policy enforcement, and auditability
+- Model Context Protocol and governed tool orchestration
+- Secure software and filesystem safety
+- Local-first automation and operational engineering
 
-Through **CyberByKris**, I independently develop, research,
-and document projects emphasizing security, reliability,
-transparency, and responsible AI adoption.
+## Featured architecture
 
-I believe effective AI systems must be more than intelligent.
-They must also be secure, explainable, governable, and
-operationally trustworthy.
+### [RADAR Framework](https://github.com/CyberByKris/radar-framework)
 
----
+A vendor-neutral reference architecture for governed and accountable agentic AI. RADAR separates reasoning, authority, execution, evidence, and human accountability so model capability does not silently become operational permission.
 
-## Areas of Focus
+- [RADAR Research Center](https://cyberbykris.com/radar/)
+- [RADAR GitHub repository](https://github.com/CyberByKris/radar-framework)
 
-- **Cybersecurity Architecture** — Security engineering,
-  threat analysis, risk management, and defense-in-depth.
+## Selected engineering projects
 
-- **AI Governance & Security** — Guardrail evaluation,
-  operating boundaries, and responsible AI deployment.
+### [SENTINEL](https://github.com/CyberByKris/sentinel-governed-ai)
 
-- **Agentic AI & Orchestration** — Secure agent collaboration,
-  tool integration, and controlled access to trusted resources.
+A bounded governed-agent proof that treats model output as untrusted and enforces default-deny source and operation policy through short-lived authorization grants, a fixed read-only executor, evidence validation, and correlated audit records.
 
-- **Model Context Protocol (MCP)** — Connecting AI systems
-  to external tools and knowledge sources through
-  governed interfaces.
+### [ROOK Governed MCP](https://github.com/CyberByKris/rook-governed-mcp)
 
-- **Applied Software Development** — Building practical
-  applications, automation, and security utilities.
-
----
-
-## Featured Projects
-
-### [RADAR — Governed and Accountable Agentic AI Systems](https://github.com/CyberByKris/radar-framework)
-
-A vendor-neutral reference architecture for governed and
-accountable agentic AI systems, supported by cross-domain
-implementation evidence and two DOI-backed independent
-research publications.
-
-**Key accomplishments:**
-
-- Published reference architecture and operational validation supplement.
-- Two documented implementation domains: cybersecurity intelligence and governed production operations.
-- 158 passing regression tests across both implementations.
-- 17 verified public production resources.
-- Seven implementation-derived governance findings.
-- Explicit authorization, independent enforcement, evidence integrity, and execution verification.
-
-**Resources:**
-
-- [GitHub Repository](https://github.com/CyberByKris/radar-framework)
-- [Research Center](https://cyberbykris.com/radar/)
-- [Original White Paper](https://doi.org/10.5281/zenodo.24569653)
-- [Supplement I](https://doi.org/10.5281/zenodo.25072520)
-
-*Never Trust. Continuously Verify. Explicitly Authorize.*
-
-### [KrispyMemphis Catalog Manager — Governed YouTube Optimization](https://github.com/CyberByKris/krispymemphis-catalog-manager)
-
-A YouTube catalog intelligence and optimization platform
-combining analytics, metadata recommendations, human
-authorization, controlled production execution, and
-RADAR-based governance.
-
-**Key accomplishments:**
-
-- YouTube Data and Analytics API integration.
-- Native macOS application launcher.
-- Human-in-the-loop production authorization.
-- 135 passing regression tests.
-- 17 verified public video tag updates.
-- External-state verification and reconciliation.
-
-This repository is a public application showcase. The working
-application source code is maintained privately.
-
-### [Rook SLM Framework](https://github.com/CyberByKris/rook-slm-framework)
-
-A boundary-first Small Language Model (SLM) reference
-architecture emphasizing governance, security, controlled
-orchestration, and enterprise AI deployment strategy.
-
-### [CanaryCop](https://github.com/CyberByKris/canarycop-landing)
-
-A file anomaly detection initiative exploring practical
-approaches to identifying suspicious file activity.
+A local-only MCP server demonstrating trusted-bridge identity, schema validation, collection and path containment, read-only tools, synthetic fixtures, and SQLite audit logging.
 
 ### [Desktop Cleaner](https://github.com/CyberByKris/desktop-cleaner)
 
-A macOS SwiftUI application for organizing desktop files
-into categorized folders, with logging, scheduling,
-and duplicate-safe file operations.
+A macOS SwiftUI application focused on conservative file handling, SHA-256 copy verification, dry-run accuracy, rollback identity checks, symlink rejection, privacy-aware logging, and isolated safety tests.
 
----
+### [ROOK WX](https://github.com/CyberByKris/rook-wx)
 
-## Publications & Research
+A self-hosted Python weather-radar display designed for Raspberry Pi and older browsers, with local animation, configurable public weather-station observations, an asset-free publication edition, and offline tests.
 
-### Incremental Guardrail Evaluation and Scoped Operating Posture for AI Agents
+### [ROOK Audiobook Studio](https://github.com/CyberByKris/rook-audiobook-studio)
 
-**Author:** Kris Boehm, CISSP
+A governed media-processing workflow that binds execution to explicit authorization, source and authorization fingerprints, deterministic validation, conservative failure behavior, and reproducibility evidence. The public edition contains synthetic fixtures only.
 
-An independently authored practitioner proposal for
-evaluating AI agent guardrails following material capability
-changes and documenting a scoped Green, Yellow, or Red
-operating posture.
+## Security and AI architecture capabilities
 
-The proposal explores a practical approach to maintaining
-appropriate security boundaries as AI systems evolve.
+- Trust-boundary and threat-model development
+- Default-deny policy and least-privilege execution design
+- Human authorization and bounded automation
+- Evidence provenance, integrity verification, and audit correlation
+- Secure local AI and MCP integration
+- Failure-safe filesystem and media-processing workflows
+- Reproducible tests, manifests, and restoration-oriented validation
 
-**[Read the publication on Zenodo](https://doi.org/10.5281/zenodo.23016882)**
+## Research and technical publications
 
----
+- [CyberByKris Research Center](https://cyberbykris.com/radar/)
+- [RADAR Framework](https://github.com/CyberByKris/radar-framework)
 
-## Engineering Philosophy
-
-I approach cybersecurity and AI development with several
-guiding principles:
-
-**Security by Design**
-Security should be an architectural requirement, not
-an afterthought.
-
-**Governance Before Autonomy**
-AI capabilities should operate within clearly defined
-authority, trust, and operational boundaries.
-
-**Evidence Over Assumptions**
-Technical claims and security decisions should be
-supported by testing, validation, and reliable evidence.
-
-**Practical Innovation**
-Technology delivers value when it solves real problems
-safely, reliably, and sustainably.
-
----
+Independent projects and publications represent my own technical work and perspectives, not those of my employer.
 
 ## Connect
 
-**CyberByKris:** https://cyberbykris.com
-
-**LinkedIn:** https://www.linkedin.com/in/krisboehm/
-
-**LinkedIn:** https://www.linkedin.com/company/cyberbykris/
-
----
-
-*Independent projects and publications represent my own
-technical work and perspectives, not those of my employer.*
+- [CyberByKris](https://cyberbykris.com)
+- [LinkedIn](https://www.linkedin.com/in/krisboehm/)
