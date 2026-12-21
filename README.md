@@ -66,6 +66,7 @@ RADAR is my vendor-neutral reference architecture for governed and accountable a
 - [RADAR in Action implementation research](https://github.com/CyberByKris/radar-framework/tree/main/research/implementations)
 - [Supplement II: When AI Capabilities Outpace Enterprise Governance](https://doi.org/10.5281/zenodo.25399477)
 - [Supplement III: From Policy to Enforcement](https://doi.org/10.5281/zenodo.25498778)
+- [Author ORCID: 0009-0007-5973-9781](https://orcid.org/0009-0007-5973-9781)
 
 In Supplement III, I evaluated independent runtime authorization across 240 formal trial records. I observed zero unauthorized effects in 80 bound attempts and preserved all 80 authorized reads with policy available. The controlled study used synthetic resources and one pinned local model.
 
